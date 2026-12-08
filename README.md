@@ -69,32 +69,6 @@ Frontend runs on `http://localhost:3000`
 
 ---
 
-## 📸 Screenshots
-
-<!-- Add screenshots: upload images to a /screenshots folder and link them like below -->
-<!-- ![Login Page](screenshots/login.png) -->
-<!-- ![Dashboard](screenshots/dashboard.png) -->
-
----
-
-## 👨‍💻 My Contributions
-
-<!-- edit: describe exactly what YOU built -->
-- Developed [e.g. farmer registration and scheme application modules] using React
-- Built REST APIs for [e.g. scheme management and application tracking] using Spring Boot
-- Designed the database schema for [e.g. farmers, schemes and applications]
-
----
-
-## 🤝 Team
-
-Built as a team project with:
-- [Ayush Dev Gupta](https://github.com/Ayushdevgupta)
-- [Gaurav](https://github.com/Gaurav9549)
-- [Abulaman](https://github.com/Abulaman23)
-
----
-
 ## 📬 Contact
 
 **Ayush Dev Gupta**
